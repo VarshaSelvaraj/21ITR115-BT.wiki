@@ -14,4 +14,9 @@ To creating a file and commit
 ![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/dc1588ae-95d1-495c-b21b-767e21780c64)
 ![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/a503298c-c921-4427-b4a6-f28c6817dbdf)
 
+4) Edit the text file and create a new branch 'dept-branch' switch to it and push the edited file to the new branch
+
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/84d597fb-8ff3-49c1-8a48-9806c6e8899d)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/0afb86b3-14b7-456c-b63c-4cd4384dcae7)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/9a99fdb1-4441-4e0f-b075-35e0aae7a485)
 
