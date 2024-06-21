@@ -26,8 +26,31 @@ To creating a file and commit
 ![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/853e30d0-6c65-4516-a959-4e37837ed8a1)
 ![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/398cad3a-3c78-4031-a7f1-e70c2ceea1de)
 
-6) Add a collaborator(settings)
-![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/a89b1411-0e6f-40c7-a1c1-10386429f2cb)
+6) Add a collaborator(settings) and wait until invite is accepted
+
+![Screenshot 2024-06-21 104559](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/4225a730-031a-401a-8c14-0f49f020c2bd)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/c8f5b50d-3551-4961-865e-6684953572f5)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/ebd8e5b7-704d-4e3b-9c1d-4b7beb20eecc)
+
+7) Make the collaborator as reviewer and wait the changes to be reviewed & approved
+
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/b2cfd2cd-efb2-4657-82bd-eb7792f72cd9)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/63fb56cd-e2ac-4d18-9fe5-22799f8c5e9b)
+ 
+8) After approval merge request approved -> confirm merge
+
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/2a6758e4-8b16-45be-ba49-6455b49c1706)
+
+Now the changes in the dept branch will be reflected in main branch 
+
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/f2c25c09-1dc0-4d1d-ac17-98c1f397bdb9)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/cfe91990-11a9-418b-8cf2-cda967a9df44)
+ 
+(the collaborator can also merge pull request, here the collaborator approved the PR and i merged the PR)
+
+
+
+
 
 
 
