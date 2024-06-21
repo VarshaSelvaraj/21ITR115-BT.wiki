@@ -20,3 +20,16 @@ To creating a file and commit
 ![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/0afb86b3-14b7-456c-b63c-4cd4384dcae7)
 ![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/9a99fdb1-4441-4e0f-b075-35e0aae7a485)
 
+5) Create a pull request comparing the 'main' & 'dept-branch'(before this add branch protection rule for main branch settings->branched->rule) 
+
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/e880464f-46ef-4cfc-af3c-f6537f6dd80a)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/853e30d0-6c65-4516-a959-4e37837ed8a1)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/398cad3a-3c78-4031-a7f1-e70c2ceea1de)
+
+6) Add a collaborator(settings)
+![image](https://github.com/VarshaSelvaraj/21ITR115-BT/assets/118598995/a89b1411-0e6f-40c7-a1c1-10386429f2cb)
+
+
+
+
+
